@@ -1,11 +1,11 @@
 {
-  "versionCode": 93,
-  "versionName": "1.92",
+  "versionCode": 94,
+  "versionName": "1.93",
   "releaseNotes": [
     "Beépített, titkosított alkalmazáson belüli frissítés.",
     "A frissítési jelszó első megadás után Android Keystore védelemmel kerül tárolásra."
   ],
-  "apkUrl": "https://raw.githubusercontent.com/mmartin1995/TrainingApp-Updates/main/releases/edzesnaplo-v1.92.enc",
-  "sha256": "ee26d2fcaa50cd2dff38d4d7e427dd08aa896ce0a7cb7167ffa0d1811c8dea67",
+  "apkUrl": "https://raw.githubusercontent.com/mmartin1995/TrainingApp-Updates/main/releases/edzesnaplo-v1.93.enc",
+  "sha256": "3104ac61ac77d3f7cf58706f5be0bc38952b92268995c86c4a25d16f8e2c194a",
   "published": true
 }
