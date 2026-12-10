@@ -2,6 +2,9 @@
   "versionCode": 150,
   "versionName": "2.0.49",
   "releaseNotes": [
+    "Korábbi és migrált edzések gyakorlatainak másolása az aktuális edzésbe.",
+    "A másolás nem viszi át a teljesített sorozatokat, és megőrzi a korábbi edzés adatait.",
+    "A nem egyértelmű római gépfokozatok nem kerülnek kilogrammértékként átvételre.",
     "Beépített, titkosított alkalmazáson belüli frissítés.",
     "A frissítési jelszó első megadás után Android Keystore védelemmel kerül tárolásra."
   ],
