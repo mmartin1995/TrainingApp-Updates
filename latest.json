@@ -1,14 +1,11 @@
 {
-  "versionCode": 150,
-  "versionName": "2.0.49",
+  "versionCode": 151,
+  "versionName": "2.0.50",
   "releaseNotes": [
-    "Korábbi és migrált edzések gyakorlatainak másolása az aktuális edzésbe.",
-    "A másolás nem viszi át a teljesített sorozatokat, és megőrzi a korábbi edzés adatait.",
-    "A nem egyértelmű római gépfokozatok nem kerülnek kilogrammértékként átvételre.",
     "Beépített, titkosított alkalmazáson belüli frissítés.",
     "A frissítési jelszó első megadás után Android Keystore védelemmel kerül tárolásra."
   ],
-  "apkUrl": "https://raw.githubusercontent.com/mmartin1995/TrainingApp-Updates/main/releases/edzesnaplo-v2.0.49.enc",
-  "sha256": "b22bfdbec2e9fb50cf77ac336e3319f66b8f31b9b2991eebf4fba0163cdefc59",
+  "apkUrl": "https://raw.githubusercontent.com/mmartin1995/TrainingApp-Updates/main/releases/edzesnaplo-v2.0.50.enc",
+  "sha256": "cf9843cd877c0f4970739e52367088441015ec93e8cd325de9fc03e0924ed3a5",
   "published": true
 }
